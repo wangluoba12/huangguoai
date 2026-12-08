@@ -1,22 +1,55 @@
 {
   "id": "huangguoai",
   "name": "黄果 AI",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "AI 短剧",
   "runtime": "js",
   "api": 1,
   "adult": true,
-  "hosts": ["thu.tegwqhtf.cc", "fdu.tegwqhtf.cc", "pku.tegwqhtf.cc", "huangguoai.com", "*.lbvrhyir.cc", "*.xxbgwypx.cc", "*.ediayikma.cc", "*.agdkczeyx.cc"],
-  "capabilities": ["search", "rankings"],
+  "hosts": [
+    "thu.iddprxiou.cc",
+    "fdu.tegwqhtf.cc",
+    "pku.tegwqhtf.cc",
+    "huangguoai.com",
+    "*.lbvrhyir.cc",
+    "*.xxbgwypx.cc",
+    "*.ediayikma.cc",
+    "*.agdkczeyx.cc"
+  ],
+  "capabilities": [
+    "search",
+    "rankings"
+  ],
   "group": "huangguo",
   "groupName": "黄果",
   "entryName": "AI",
-  "aliases": ["huangguo", "huangguoai.com"],
-  "hostSuffixes": [".tegwqhtf.cc", ".lbvrhyir.cc", ".xxbgwypx.cc", ".ediayikma.cc", ".agdkczeyx.cc"],
-  "baseUrl": "https://thu.tegwqhtf.cc",
+  "aliases": [
+    "huangguo",
+    "huangguoai.com"
+  ],
+  "hostSuffixes": [
+    ".iddprxiou.cc",
+    ".lbvrhyir.cc",
+    ".xxbgwypx.cc",
+    ".ediayikma.cc",
+    ".agdkczeyx.cc"
+  ],
+  "baseUrl": "https://thu.iddprxiou.cc",
   "rankings": [
-    { "id": "huangguo-hot", "name": "热播榜", "description": "黄果站点热播 TOP 20；每日更新。" },
-    { "id": "huangguo-recommend", "name": "推荐榜", "description": "黄果站点推荐 TOP 20。" },
-    { "id": "huangguo-potential", "name": "潜力榜", "description": "黄果站点潜力 TOP 20。" }
+    {
+      "id": "huangguo-hot",
+      "name": "热播榜",
+      "description": "黄果站点热播 TOP 20；每日更新。"
+    },
+    {
+      "id": "huangguo-recommend",
+      "name": "推荐榜",
+      "description": "黄果站点推荐 TOP 20。"
+    },
+    {
+      "id": "huangguo-potential",
+      "name": "潜力榜",
+      "description": "黄果站点潜力 TOP 20。"
+    }
   ]
 }
