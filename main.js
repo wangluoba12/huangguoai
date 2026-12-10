@@ -1,8 +1,8 @@
-const siteBaseUrl = "https://thu.iddprxiou.cc";
+const siteBaseUrl = "https://thu.pkkeywzc.cc";
 const userAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1";
 const channel = "huangguoai.com";
 const searchPageSize = 20;
-const baseMirrors = ["https://thu.iddprxiou.cc", "https://fdu.tegwqhtf.cc", "https://pku.tegwqhtf.cc", "https://huangguoai.com", "https://thu.lbvrhyir.cc"];
+const baseMirrors = ["https://thu.pkkeywzc.cc", "https://fdu.tegwqhtf.cc", "https://pku.tegwqhtf.cc", "https://huangguoai.com", "https://thu.lbvrhyir.cc"];
 const mirrorDomains = ["lbvrhyir.cc", "xxbgwypx.cc", "ediayikma.cc", "agdkczeyx.cc"];
 const categoryCacheKey = "categories";
 const categoryCacheTtlMs = 10 * 60 * 1000;
@@ -455,7 +455,7 @@ function generatedMirrors(seed, count) {
 
 function urlCandidates(raw) {
   const address = parseAddress(raw);
-  if (!address || (address.hostname !== "huangguoai.com" && address.hostname !== "thu.iddprxiou.cc" && address.hostname !== "fdu.tegwqhtf.cc" && address.hostname !== "pku.tegwqhtf.cc")) {
+  if (!address || (address.hostname !== "huangguoai.com" && address.hostname !== "thu.pkkeywzc.cc" && address.hostname !== "fdu.tegwqhtf.cc" && address.hostname !== "pku.tegwqhtf.cc")) {
     return [raw];
   }
   const found = [];
