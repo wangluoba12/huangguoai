@@ -1,13 +1,13 @@
 {
   "id": "huangguoai",
   "name": "黄果 AI",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "AI 短剧",
   "runtime": "js",
   "api": 1,
   "adult": true,
   "hosts": [
-    "thu.pkkeywzc.cc",
+    "thu.wysqmxmna.cc",
     "fdu.tegwqhtf.cc",
     "pku.tegwqhtf.cc",
     "huangguoai.com",
@@ -28,13 +28,13 @@
     "huangguoai.com"
   ],
   "hostSuffixes": [
-    ".pkkeywzc.cc",
+    ".wysqmxmna.cc",
     ".lbvrhyir.cc",
     ".xxbgwypx.cc",
     ".ediayikma.cc",
     ".agdkczeyx.cc"
   ],
-  "baseUrl": "https://thu.pkkeywzc.cc",
+  "baseUrl": "https://thu.wysqmxmna.cc",
   "rankings": [
     {
       "id": "huangguo-hot",
