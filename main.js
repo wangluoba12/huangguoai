@@ -590,7 +590,7 @@ function chapterOf(sourceId, episode, title) {
     key = "ep-" + episode;
     pageUrl += key + "/";
   }
-  return { id: host.chapterId(sourceId, key), source: host.source, title: firstNonEmpty(title, "第" + episode + "集"), pageUrl, currentEpisode: episode };
+  return { id: host.chapterId(sourceId, key), source: host.source, title: firstNonEmpty(title, "第" + episode + "集"), currentEpisode: episode };
 }
 
 function sortChapters(chapters) {
