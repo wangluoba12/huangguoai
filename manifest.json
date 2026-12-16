@@ -1,8 +1,8 @@
 {
   "id": "huangguoai",
   "name": "黄果 AI",
-  "version": "1.0.12",
-  "description": "AI 短剧",
+  "version": "1.0.14",
+  "description": "AI 短剧（修复播放CDN证书过期：流地址降级 http）",
   "runtime": "js",
   "api": 1,
   "adult": true,

@@ -776,7 +776,12 @@ module.exports = {
     if (separator < 0 || sourceId === "") {
       throw new Error("黄果剧集信息无效");
     }
-    const address = playUrl(sourceId, chapterEpisode(task.chapter, task.index));
+    let address = playUrl(sourceId, chapterEpisode(task.chapter, task.index));
+    // 部分播放 CDN 的泛域名证书已过期，https 会被客户端拒绝；
+    // 带 auth_key 的 m3u8 走 http 可正常访问，仅对过期域名降级。
+    if (address.startsWith("https://") && /(^|\.)tjyyjk\.cn\//.test(address)) {
+      address = "http://" + address.slice("https://".length);
+    }
     return host.finishMedia({ url: address, referer: firstNonEmpty(task.chapter.referer || "", siteBaseUrl + "/") });
   },
 
