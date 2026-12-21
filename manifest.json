@@ -1,13 +1,13 @@
 {
   "id": "huangguoai",
   "name": "黄果 AI",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "description": "AI 短剧（修复播放CDN证书过期：流地址降级 http）",
   "runtime": "js",
   "api": 1,
   "adult": true,
   "hosts": [
-    "thu.qgfhbtzekrm.cc",
+    "thu.haogbbbwrsa.cc",
     "fdu.tegwqhtf.cc",
     "pku.tegwqhtf.cc",
     "huangguoai.com",
@@ -28,13 +28,13 @@
     "huangguoai.com"
   ],
   "hostSuffixes": [
-    ".qgfhbtzekrm.cc",
+    ".haogbbbwrsa.cc",
     ".lbvrhyir.cc",
     ".xxbgwypx.cc",
     ".ediayikma.cc",
     ".agdkczeyx.cc"
   ],
-  "baseUrl": "https://thu.qgfhbtzekrm.cc",
+  "baseUrl": "https://thu.haogbbbwrsa.cc",
   "rankings": [
     {
       "id": "huangguo-hot",
